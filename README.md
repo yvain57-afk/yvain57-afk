@@ -18,10 +18,25 @@ A local workspace for image series, built on Cowart. Each finished image is save
 
 Open the HTML file, insert a note, then finish the layout. The demo draws all eleven posters locally, with no API key.
 
-## 正在试做 · Experiments
+## [灯火归营 · Swipe Camp](https://yvain57-afk.github.io/swipe-camp/)
 
-- **Usage Bar** · 在 Mac 菜单栏查看最近一次记录的 Codex 额度，过期数字自动隐藏。A macOS menu bar view that hides expired usage readings.
-- **Swipe Camp** · 提着灯赶一段 45 秒的夜路。手指往回滑时，角色立刻转向。A 45-second browser game about making a change of direction feel immediate.
+**[直接试玩 · Play now](https://yvain57-afk.github.io/swipe-camp/)**　·　[离线下载 · Offline](https://github.com/yvain57-afk/swipe-camp/releases/download/v1.0.0/Swipe-Camp.html)　·　[MIT 源码 · Source](https://github.com/yvain57-afk/swipe-camp)
+
+一条夜路，三次机会，45 秒。你能带几盏灯回营？
+
+A 45-second lantern run. Drag or use the arrow keys. Collect six lights for a shield and beat your best score.
+
+## [Usage Bar · Mac 菜单栏额度](https://github.com/yvain57-afk/usage-bar)
+
+<img src="https://raw.githubusercontent.com/yvain57-afk/usage-bar/v0.1.0/preview-zh.png" width="320" alt="中文菜单栏额度示例" /> <img src="https://raw.githubusercontent.com/yvain57-afk/usage-bar/v0.1.0/preview-en.png" width="320" alt="Usage Bar demo readings" />
+
+在 Mac 菜单栏查看本机最近的 Codex 额度记录和重置倒计时。先用示例试一试，点确认才读取本机数据。
+
+A local macOS utility that shows the last recorded Codex limits and reset times. Starts in demo mode. No sign-in or network calls.
+
+[下载源码 · Source release](https://github.com/yvain57-afk/usage-bar/releases/tag/v0.1.0)　·　[编译说明 · Build instructions](https://github.com/yvain57-afk/usage-bar#readme)
+
+## 反馈 · Feedback
 
 欢迎用示例数据说明你点了什么、期待看到什么、实际发生了什么。请勿附上密钥、会话记录或未公开的作品。
 
