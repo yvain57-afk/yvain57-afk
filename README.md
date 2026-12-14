@@ -26,15 +26,15 @@ Open the HTML file, insert a note, then finish the layout. The demo draws all el
 
 A 45-second lantern run. Drag or use the arrow keys. Collect six lights for a shield and beat your best score.
 
-## [Usage Bar · Mac 菜单栏额度](https://github.com/yvain57-afk/usage-bar)
+## [Usage Bar · Mac 菜单栏额度](https://yvain57-afk.github.io/usage-bar/)
 
-<img src="https://raw.githubusercontent.com/yvain57-afk/usage-bar/v0.1.0/preview-zh.png" width="320" alt="中文菜单栏额度示例" /> <img src="https://raw.githubusercontent.com/yvain57-afk/usage-bar/v0.1.0/preview-en.png" width="320" alt="Usage Bar demo readings" />
+<img src="https://raw.githubusercontent.com/yvain57-afk/usage-bar/a4dab911182bf169991a4da4e9df9e9b58cdc7b5/docs/preview-zh.png" width="320" alt="中文菜单栏额度示例" /> <img src="https://raw.githubusercontent.com/yvain57-afk/usage-bar/a4dab911182bf169991a4da4e9df9e9b58cdc7b5/docs/preview-en.png" width="320" alt="Usage Bar demo readings" />
 
 在 Mac 菜单栏查看本机最近的 Codex 额度记录和重置倒计时。先用示例试一试，点确认才读取本机数据。
 
 A local macOS utility that shows the last recorded Codex limits and reset times. Starts in demo mode. No sign-in or network calls.
 
-[下载源码 · Source release](https://github.com/yvain57-afk/usage-bar/releases/tag/v0.1.0)　·　[编译说明 · Build instructions](https://github.com/yvain57-afk/usage-bar#readme)
+[英文介绍 · Website](https://yvain57-afk.github.io/usage-bar/)　·　[源码 · Source](https://github.com/yvain57-afk/usage-bar)
 
 ## 反馈 · Feedback
 
