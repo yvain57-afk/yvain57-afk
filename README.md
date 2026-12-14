@@ -34,7 +34,7 @@ A 45-second lantern run. Drag or use the arrow keys. Collect six lights for a sh
 
 A local macOS utility that shows the last recorded Codex limits and reset times. Starts in demo mode. No sign-in or network calls.
 
-[英文介绍 · Website](https://yvain57-afk.github.io/usage-bar/)　·　[源码 · Source](https://github.com/yvain57-afk/usage-bar)
+**[下载 Mac 版 · Download for Mac](https://github.com/yvain57-afk/usage-bar/releases/download/v0.2.0/UsageBar-0.2.0.zip)**　·　[英文介绍 · Website](https://yvain57-afk.github.io/usage-bar/)　·　[源码 · Source](https://github.com/yvain57-afk/usage-bar)
 
 ## 反馈 · Feedback
 
