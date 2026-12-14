@@ -28,13 +28,13 @@ A 45-second lantern run. Drag or use the arrow keys. Collect six lights for a sh
 
 ## [Usage Bar · Mac 菜单栏额度](https://yvain57-afk.github.io/usage-bar/)
 
-<img src="https://raw.githubusercontent.com/yvain57-afk/usage-bar/a4dab911182bf169991a4da4e9df9e9b58cdc7b5/docs/preview-zh.png" width="320" alt="中文菜单栏额度示例" /> <img src="https://raw.githubusercontent.com/yvain57-afk/usage-bar/a4dab911182bf169991a4da4e9df9e9b58cdc7b5/docs/preview-en.png" width="320" alt="Usage Bar demo readings" />
+<img src="https://raw.githubusercontent.com/yvain57-afk/usage-bar/0d4fd2b18f83155c7561c2ee23fa3e8c337ca7e4/docs/preview-zh.png" width="320" alt="中文菜单栏额度示例" /> <img src="https://raw.githubusercontent.com/yvain57-afk/usage-bar/0d4fd2b18f83155c7561c2ee23fa3e8c337ca7e4/docs/preview-en.png" width="320" alt="Usage Bar demo readings" />
 
-在 Mac 菜单栏查看本机最近的 Codex 额度记录和重置倒计时。先用示例试一试，点确认才读取本机数据。
+在 Mac 菜单栏并排查看 Codex 和 Antigravity 不同账号的剩余额度，固定常用读数，查看重置倒计时。可读取本机 Codex 记录，手动填写或导入已有报告。
 
-A local macOS utility that shows the last recorded Codex limits and reset times. Starts in demo mode. No sign-in or network calls.
+Compare saved Codex and Antigravity readings across accounts. Pin one to your Mac menu bar and see when it resets. Works offline.
 
-**[下载 Mac 版 · Download for Mac](https://github.com/yvain57-afk/usage-bar/releases/download/v0.2.0/UsageBar-0.2.0.zip)**　·　[英文介绍 · Website](https://yvain57-afk.github.io/usage-bar/)　·　[源码 · Source](https://github.com/yvain57-afk/usage-bar)
+**[下载 Mac 版 · Download for Mac](https://github.com/yvain57-afk/usage-bar/releases/download/v0.3.0/UsageBar-0.3.0.zip)**　·　[英文介绍 · Website](https://yvain57-afk.github.io/usage-bar/)　·　[源码 · Source](https://github.com/yvain57-afk/usage-bar)
 
 ## 反馈 · Feedback
 
